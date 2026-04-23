@@ -1,0 +1,59 @@
+{
+  "description": "主题【沙漠幻梦】的作品列表。每个作品可配置项：id / title / description / cover(图片预览) / downloadUrl(下载地址) / filename / tags。",
+  "works": [
+    {
+      "id": "desert-01",
+      "title": "赤砂之语",
+      "description": "风在沙脊上雕刻出千万重纹路，每一道都是沙漠写给自己的情书。",
+      "cover": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "赤砂之语.webp",
+      "tags": ["沙丘", "光影", "自然"]
+    },
+    {
+      "id": "desert-02",
+      "title": "星夜撒哈拉",
+      "description": "银河倾倒在无垠沙海之上，篝火边的旅人仰望着另一颗星球。",
+      "cover": "https://images.unsplash.com/photo-1682686580391-615b1f28e5ee?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1682686580391-615b1f28e5ee?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "星夜撒哈拉.webp",
+      "tags": ["星空", "沙漠", "夜色"]
+    },
+    {
+      "id": "desert-03",
+      "title": "暮色峡谷",
+      "description": "夕阳在红岩上涂抹出一层蜂蜜色的光晕，仿佛远古生物沉睡的脊背。",
+      "cover": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "暮色峡谷.webp",
+      "tags": ["峡谷", "夕阳", "地貌"]
+    },
+    {
+      "id": "desert-04",
+      "title": "孤生",
+      "description": "一株仙人掌在沙海尽头挺立，它的影子比它本身更顽强。",
+      "cover": "https://images.unsplash.com/photo-1459666644539-a9755287d6b0?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1459666644539-a9755287d6b0?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "孤生.webp",
+      "tags": ["仙人掌", "剪影", "生命"]
+    },
+    {
+      "id": "desert-05",
+      "title": "驼铃向晚",
+      "description": "骆驼一步一步把太阳驮向地平线的那端，铃声敲碎了风。",
+      "cover": "https://picsum.photos/seed/camel-sunset/900/600.webp",
+      "downloadUrl": "https://picsum.photos/seed/camel-sunset/2400/1600.webp",
+      "filename": "驼铃向晚.webp",
+      "tags": ["骆驼", "黄昏", "旅途"]
+    },
+    {
+      "id": "desert-06",
+      "title": "沙丘几何",
+      "description": "俯瞰之下，沙丘像一部缓慢流动的乐谱，写给看不见的风。",
+      "cover": "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "沙丘几何.webp",
+      "tags": ["俯拍", "纹理", "极简"]
+    }
+  ]
+}

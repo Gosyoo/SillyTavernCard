@@ -1,0 +1,50 @@
+{
+  "$schema": "themes configuration",
+  "description": "主题列表可配置数据 —— 包含主题元信息（标题/描述/图片）与作品、更多作品数据 JSON 文件路径。",
+  "themes": [
+    {
+      "id": "desert",
+      "name": "沙漠幻梦",
+      "subtitle": "Desert Reverie · 沙与星的叙事",
+      "description": "暖沙黄与珊瑚红交织，绵延起伏的沙丘之上漂浮着不知名的机械残骸与古老神殿的剪影。此分页收录一组能唤起远行记忆的沙漠风景，它们是关于燥热、光影与孤独旅行的想象。",
+      "image": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "palette": ["#c6854a", "#d85c43", "#7a4e6b", "#eed7a8", "#3a2a1f"],
+      "decor": "desert",
+      "worksFile": "works/desert.json",
+      "moreFile": "more/desert.json"
+    },
+    {
+      "id": "cosmos",
+      "name": "深空之蓝",
+      "subtitle": "Cosmic Blue · 在星海里漂流",
+      "description": "天青、暮紫与星辰的金黄——这是 Moebius 最常描绘的那种寂静而辽阔的宇宙色调。此分页集合了一组关于星空与深空的影像，献给每个在深夜仰望的人。",
+      "image": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "palette": ["#4a6aa6", "#8a6ab0", "#d8a24a", "#c7d1e6", "#1b2340"],
+      "decor": "cosmos",
+      "worksFile": "works/cosmos.json",
+      "moreFile": "more/cosmos.json"
+    },
+    {
+      "id": "oasis",
+      "name": "翡翠绿洲",
+      "subtitle": "Verdant Oasis · 青苔与雨林的低语",
+      "description": "薄荷绿、海松青与金色点缀——在 Moebius 的笔下，绿洲总是藏着神秘的仪式与奇异的植物。此分页记录的是雨林、竹林与苔藓深处的潮湿气息，以及它们隐藏的秘密。",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "palette": ["#4d9478", "#2f6a7a", "#d49a3c", "#bcd9c3", "#1f3a34"],
+      "decor": "oasis",
+      "worksFile": "works/oasis.json",
+      "moreFile": "more/oasis.json"
+    },
+    {
+      "id": "horizon",
+      "name": "赤金暮原",
+      "subtitle": "Golden Horizon · 落日与远山的合唱",
+      "description": "珊瑚粉、赭石色与湖蓝的交界，是一天之中最温柔的半小时。这里收录着那些在黄昏被光染色的大地、海面与云层，每一张都像 Moebius 书里一格未被上色的分镜。",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "palette": ["#d06a6a", "#5d90a6", "#e3b04b", "#f0c9b8", "#3e1f24"],
+      "decor": "horizon",
+      "worksFile": "works/horizon.json",
+      "moreFile": "more/horizon.json"
+    }
+  ]
+}

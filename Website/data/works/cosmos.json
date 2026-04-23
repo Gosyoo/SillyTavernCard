@@ -1,0 +1,59 @@
+{
+  "description": "主题【深空之蓝】的作品列表。",
+  "works": [
+    {
+      "id": "cosmos-01",
+      "title": "银河之河",
+      "description": "夜空裂开一道银色的河，我们都不过是河里正在远游的光。",
+      "cover": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "银河之河.webp",
+      "tags": ["银河", "星空", "长曝"]
+    },
+    {
+      "id": "cosmos-02",
+      "title": "紫色星云",
+      "description": "一团古老恒星的遗骸，在真空里缓慢绽放成不会凋谢的花。",
+      "cover": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "紫色星云.webp",
+      "tags": ["星云", "深空", "紫调"]
+    },
+    {
+      "id": "cosmos-03",
+      "title": "月之静海",
+      "description": "月亮平静的正面，像一枚被时间打磨光滑的贝壳。",
+      "cover": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1446776877081-d282a0f896e2?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "月之静海.webp",
+      "tags": ["月亮", "天体", "寂静"]
+    },
+    {
+      "id": "cosmos-04",
+      "title": "孤星的守望",
+      "description": "一棵树独自守望着星星们整夜的舞会，风也轻轻压低了声音。",
+      "cover": "https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "孤星的守望.webp",
+      "tags": ["星夜", "树", "地景"]
+    },
+    {
+      "id": "cosmos-05",
+      "title": "极光的语言",
+      "description": "极光用绿色与青蓝写下一封长信，只有懂冰与磁的人能读。",
+      "cover": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "极光的语言.webp",
+      "tags": ["极光", "冰原", "夜色"]
+    },
+    {
+      "id": "cosmos-06",
+      "title": "星穹之窗",
+      "description": "从地球最后一扇窗望出去，宇宙正开始无声的节日。",
+      "cover": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=75&fm=webp",
+      "downloadUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2400&q=85&fm=webp",
+      "filename": "星穹之窗.webp",
+      "tags": ["地球", "深空", "幻想"]
+    }
+  ]
+}
